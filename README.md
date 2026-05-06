@@ -8,3 +8,5 @@ Answer: No, the testing scale is to large.
 2) Would you use a unit test to test the “max message length” feature of a messaging application? Why or why not? For this question, assume the “max message length” feature prevents the user from typing more than 80 characters.
 Answer: Yes. It's an important feature with a small scale.
 
+https://howardguan24.github.io/Lab5_Starter/explore.html
+https://howardguan24.github.io/Lab5_Starter/expose.html
